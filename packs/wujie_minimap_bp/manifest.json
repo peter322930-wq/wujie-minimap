@@ -1,0 +1,45 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Wujie Minimap [BP]",
+    "description": "HUD minimap for Bedrock servers. Type /m to toggle.",
+    "uuid": "6f1c2a7e-3b54-4d19-9a6e-2c8d5f0b7a41",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "b3e8d5c0-7a21-4f6b-8d93-1e4a6c2f9b57",
+      "entry": "scripts/minimap.js",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "d2a94c61-58e7-4b30-b1f4-7c9e0a3d6258",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.10.0"
+    }
+  ]
+}

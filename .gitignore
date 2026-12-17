@@ -1,0 +1,7 @@
+*.bak*
+.env
+*token*.txt
+*key*.txt
+__pycache__/
+dist/
+mod_colors.json

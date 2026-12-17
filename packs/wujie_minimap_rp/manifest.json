@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Wujie Minimap [RP]",
+    "description": "HUD minimap for Bedrock servers. Type /m to toggle.",
+    "uuid": "d2a94c61-58e7-4b30-b1f4-7c9e0a3d6258",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "0e7b3f92-c4a6-4d85-9e12-5a8f1d6c3b74",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}
